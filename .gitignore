@@ -1,0 +1,7 @@
+.venv/
+data/
+artifacts/
+churn.xlsx
+converter.py
+__pycache__/
+*.egg-info/
